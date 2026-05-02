@@ -1,0 +1,117 @@
+# Documentation Basics
+
+## 1. What is Documentation?
+
+Documentation is written content that explains how something works. It helps users, developers, and stakeholders understand a product, system, or process.
+
+---
+
+## 2. Types of Documentation
+
+### a. User Documentation
+
+* Guides for end-users
+* Examples: manuals, FAQs, tutorials
+
+### b. Technical Documentation
+
+* Written for developers or engineers
+* Examples: API docs, system architecture, code comments
+
+### c. Process Documentation
+
+* Describes workflows and procedures
+* Examples: onboarding guides, SOPs (Standard Operating Procedures)
+
+---
+
+## 3. Key Principles
+
+### Clarity
+
+* Use simple, direct language
+* Avoid jargon unless necessary
+
+### Consistency
+
+* Use the same terms and formatting throughout
+
+### Structure
+
+* Organize content with headings and sections
+* Use bullet points for readability
+
+### Accuracy
+
+* Ensure all information is correct and up to date
+
+---
+
+## 4. Basic Structure of a Document
+
+1. **Title**
+
+   * Clear and descriptive
+
+2. **Introduction**
+
+   * Overview of what the document covers
+
+3. **Prerequisites**
+
+   * What the reader should know beforehand
+
+4. **Main Content**
+
+   * Step-by-step instructions or explanations
+
+5. **Examples**
+
+   * Show practical usage
+
+6. **Troubleshooting**
+
+   * Common issues and solutions
+
+7. **Conclusion**
+
+   * Summary or next steps
+
+---
+
+## 5. Writing Tips
+
+* Write for your audience
+* Use active voice (e.g., "Click the button" instead of "The button should be clicked")
+* Keep sentences short and focused
+* Include visuals when helpful
+* Review and update regularly
+
+---
+
+## 6. Tools for Documentation
+
+* Markdown editors (e.g., VS Code)
+* Documentation platforms (e.g., Notion, Confluence)
+* Static site generators (e.g., Docusaurus, MkDocs)
+
+---
+
+## 7. Example Snippet (Markdown)
+
+```markdown
+# Getting Started
+
+## Installation
+1. Download the package
+2. Run the installer
+
+## Usage
+Run the following command:
+```
+
+---
+
+## 8. Final Thoughts
+
+Good documentation saves time, reduces confusion, and improves user experience. Treat it as an essential part of any project—not an afterthought.
